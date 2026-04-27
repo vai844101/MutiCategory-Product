@@ -1,0 +1,17 @@
+
+> dynamic-multi-category-catalog@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.23.0.1:3000
+✓ Ready in 1795ms
+Creating turbopack project { dir: 'C:\\Assigment', testMode: true }
+
+○ Compiling / ...
+ GET / 200 in 10.6s (next.js: 9.9s, application-code: 740ms)
+ GET / 200 in 2.9s (next.js: 32ms, application-code: 2.9s)
+ GET / 200 in 790ms (next.js: 22ms, application-code: 768ms)
+ GET /item/bikes-kawasaki-ninja-h2 200 in 2.6s (next.js: 2.3s, generate-params: 1122ms, application-code: 302ms)
+ GET / 200 in 293ms (next.js: 11ms, application-code: 282ms)
+[?25h

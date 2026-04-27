@@ -1,0 +1,20 @@
+Error: Route "/item/[slug]" used `params.slug`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at ItemDetailPage (src\app\item\[slug]\page.js:28:37)
+  26 |
+  27 | export default function ItemDetailPage({ params }) {
+> 28 |   const item = getItemBySlug(params.slug);
+     |                                     ^
+  29 |
+  30 |   if (!item) {
+  31 |     notFound();
+Error: Route "/item/[slug]" used `params.slug`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at Module.generateMetadata (src\app\item\[slug]\page.js:13:37)
+  11 |
+  12 | export function generateMetadata({ params }) {
+> 13 |   const item = getItemBySlug(params.slug);
+     |                                     ^
+  14 |
+  15 |   if (!item) {
+  16 |     return {
+memory allocation of 16777216 bytes failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
